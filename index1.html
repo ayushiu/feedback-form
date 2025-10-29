@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback Form</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      background: rgb(231, 241, 243);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: rgb(7, 8, 44);
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .container {
+      max-width: 500px;
+      background: white;
+      margin: 40px auto;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h3 {
+      color: rgb(7, 8, 44);
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      border: none;
+      background: rgb(7, 8, 44);
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: rgb(20, 25, 70);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>We value your feedback</h1>
+  </header>
+
+  <div class="container">
+    <form action="#" method="post">
+      <h3>Share your thoughts</h3>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="rating">Rate our service:</label>
+      <select id="rating" required>
+        <option value="">Select</option>
+        <option value="5">(5 stars)</option>
+        <option value="4"> (4 stars)</option>
+        <option value="3"> (3 stars)</option>
+        <option value="2"> (2 stars)</option>
+        <option value="1"> (1 star)</option>
+      </select>
+
+      <label for="feedback">Feedback:</label>
+      <textarea id="feedback" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
